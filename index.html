@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CV - Cindy Rahmawati</title>
+  <meta name="description" content="Personal CV of Cindy Rahmawati, fifth-semester Informatics Engineering student at Universitas Nurtanio Bandung." />
+  <link rel="icon" href="favicon.ico" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <button id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode">
+    <i class="fas fa-moon" aria-hidden="true"></i> <span>Dark mode</span>
+  </button>
+
+  <aside class="sidebar">
+    <div class="profile-box">
+      <img src="assets/img/profile.jpg" alt="Portrait of Cindy Rahmawati" class="profile-img" />
+      <div class="profile-text">
+        <p class="profile-name">Cindy Rahmawati</p>
+        <p class="profile-role">Informatics Engineering student</p>
+      </div>
+    </div>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+      <i class="fas fa-bars" aria-hidden="true"></i>
+    </button>
+
+    <nav class="nav-menu" id="navMenu" aria-label="Sections">
+      <a href="#about" class="nav-link active">About</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#interests" class="nav-link">Interests</a>
+    </nav>
+  </aside>
+
+  <main class="main-content">
+
+    <section id="about" class="section">
+      <div class="container">
+        <h1 class="hero-title">Cindy Rahmawati</h1>
+        <p class="hero-subtitle">Informatics Engineering student, Universitas Nurtanio Bandung</p>
+
+        <p class="lead-text">
+          I'm a fifth-semester Computer Science student building my web development skills through coursework and hands-on practice, including this personal CV website.
+        </p>
+
+        <div class="action-buttons">
+          <a href="assets/CV_Cindy_Rahmawati.pdf" download="CV_Cindy_Rahmawati.pdf" class="btn btn-primary" id="downloadBtn">
+            <i class="fas fa-download" aria-hidden="true"></i> Download CV (PDF)
+          </a>
+          <a href="mailto:emailkamu@example.com" class="btn btn-secondary">
+            <i class="fas fa-envelope" aria-hidden="true"></i> Get in touch
+          </a>
+        </div>
+
+        <ul class="social-links" aria-label="Profiles">
+          <li><a href="https://www.linkedin.com/in/" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a></li>
+          <li><a href="mailto:emailkamu@example.com" class="social-btn" aria-label="Email"><i class="fas fa-envelope" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.instagram.com/cindyraaaaaa" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a></li>
+          <li><a href="https://wa.me/" class="social-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <article class="entry">
+          <p class="entry-date">2024 to present<br><span>Semester 5</span></p>
+          <div class="entry-body">
+            <h3>Universitas Nurtanio Bandung</h3>
+            <p class="subheading">Bachelor of Informatics Engineering, Faculty of Computer Science and Informatics</p>
+            <p>Coursework focuses on web application development, mobile programming, artificial intelligence, and cloud computing.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+        <p class="subheading">Languages and tools</p>
+        <ul class="skills-grid">
+          <li class="skill-chip"><i class="fab fa-html5" aria-hidden="true"></i> HTML5</li>
+          <li class="skill-chip"><i class="fab fa-css3-alt" aria-hidden="true"></i> CSS3</li>
+          <li class="skill-chip"><i class="fab fa-js" aria-hidden="true"></i> JavaScript</li>
+          <li class="skill-chip"><i class="fab fa-java" aria-hidden="true"></i> Java (Android)</li>
+          <li class="skill-chip"><i class="fas fa-database" aria-hidden="true"></i> SQL and databases</li>
+          <li class="skill-chip"><i class="fab fa-git-alt" aria-hidden="true"></i> Git and GitHub</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="interests" class="section">
+      <div class="container">
+        <h2 class="section-title">Interests</h2>
+        <p class="lead-text">
+          Outside my academic life as an Informatics Engineering student, I enjoy playing games, watching movies, listening to podcasts, and exploring creative hobbies such as drawing and sewing. I also appreciate quiet days spent relaxing at home. Whenever inspiration strikes, I enjoy learning something new or improving the skills I already have. I also have a passion for teaching and sharing knowledge with others, and I hope to become an educator someday.
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year">2026</span> Cindy Rahmawati</p>
+    </footer>
+
+  </main>
+
+  <script src="js/scripts.js"></script>
+</body>
+</html>
